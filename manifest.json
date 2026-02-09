@@ -1,0 +1,17 @@
+{
+    "name": "Rate my CUNY Professors",
+    "description": "Displays RMP scores on CUNY schedule builder",
+    "version": "1.0",
+    "manifest_version": 3,
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "content_scripts": [
+        {
+            "js": ["scripts/content.js"],
+            "matches": [
+                "https://sb.cunyfirst.cuny.edu/criteria.jsp"
+            ]
+        }
+    ]
+}
